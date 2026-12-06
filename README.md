@@ -8,7 +8,7 @@ This repository serves as a learning resource, practice workspace, and reference
 
 ## 📖 Overview
 
-Spring Boot Backend Mastery focuses on the essential skills required for professional backend development, including:-
+Spring Boot Backend Mastery focuses on the essential skills required for professional backend development, including:
 
 - REST API Development
 - Spring Boot Fundamentals
